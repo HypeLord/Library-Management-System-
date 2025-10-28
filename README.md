@@ -1,1 +1,3 @@
-# Library-Management-System-
+EMMANUEL SHEKU
+BIT1101
+905005362
